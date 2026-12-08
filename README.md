@@ -1,8 +1,8 @@
 # Gustavo Urbina Guzmán
 
-**Auditor y Contador Público** (UDP) con formación en **Ingeniería en Informática** (Duoc UC), basado en Santiago, Chile.
+Auditor y Contador Público (UDP) con formación en Ingeniería en Informática (Duoc UC), en Santiago, Chile.
 
-Trabajo en la intersección entre **riesgos, analítica de datos y desarrollo de software**: construyo aplicaciones web full stack, microservicios REST y flujos de automatización orientados a control interno, monitoreo de transacciones y análisis de datos financieros.
+Desarrollo aplicaciones web full stack, APIs REST y scripts de automatización enfocados en riesgos, control interno, monitoreo de transacciones y análisis de datos.
 
 ---
 
