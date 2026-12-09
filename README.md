@@ -12,8 +12,7 @@ Desarrollo aplicaciones web full stack, APIs REST y scripts de automatización e
 |---|---|---|---|
 | **[Revisión de Transacciones y Gestión de Alertas](https://github.com/Gustavo2142/revision-transacciones)** | Revisión de alertas de transacciones en CLP, validación de cambios de estado e historial auditable con JWT y tests automatizados. | Java 21 (Spring Boot), React, TypeScript, PostgreSQL (Flyway), JUnit 5, Testcontainers, Playwright, Docker, GitHub Actions | [App en vivo](https://revision-transacciones-web.onrender.com) |
 | **[API de Detección de Fraude y Explicabilidad](https://github.com/Gustavo2142/fraude-ml-api)** | Microservicio REST que predice fraude en transacciones simuladas desbalanceadas y devuelve explicabilidad por transacción con SHAP en tiempo real. | Python, FastAPI, XGBoost, scikit-learn, SHAP, Pydantic, Docker | [Swagger / Docs](https://fraude-ml-api.onrender.com/docs) |
-| **[Beautiva Chile](https://github.com/Gustavo2142/beautiva-chile)** | Sitio web responsivo localizado para el mercado chileno con generación estática y descarga automatizada de activos. | Next.js 16, React 19, TypeScript, Tailwind CSS 4 | — |
-| **GUX Studio e Integración de APIs** | Sitio web en producción e integraciones backend con webhooks, tokens/secretos y APIs externas (Meta Graph, Gemini, Google Calendar). | React, Next.js, TypeScript, Cloudflare Workers, FastAPI, PostgreSQL (Supabase), Cloudflare D1 | [gux-studio.pages.dev](https://gux-studio.pages.dev) |
+| **GUX Studio y Asistente Comercial 24/7** | Sitio web comercial en producción y agente 24/7 que atiende consultas por web, WhatsApp e Instagram (Meta Graph API), registra contactos y responde con Llama 3.3 o Gemini. | Next.js, React, TypeScript, CSS, Cloudflare Pages/Workers, Durable Objects, Cloudflare D1 (SQLite), Llama 3.3, Gemini | [gux-studio.pages.dev](https://gux-studio.pages.dev) |
 
 ---
 
