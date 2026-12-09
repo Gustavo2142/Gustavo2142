@@ -21,8 +21,8 @@ Desarrollo aplicaciones web full stack, APIs REST y scripts de automatización e
 
 - **Backend y APIs:** Java (Spring Boot), Python (FastAPI, Flask), Node.js (Cloudflare Workers), APIs REST, OpenAPI/Swagger, JWT, webhooks
 - **Frontend:** TypeScript, JavaScript, React, Next.js, Vite, Tailwind CSS
-- **Datos y Analítica:** SQL, PostgreSQL, Pandas, NumPy, scikit-learn, XGBoost, SHAP, Power BI, procesos ETL
-- **Cloud, DevOps y Pruebas:** Docker, Docker Compose, Git, GitHub Actions (CI/CD), Render, Flyway, Supabase, Cloudflare D1, JUnit 5, Testcontainers, Playwright
+- **Datos y Analítica:** SQL, PostgreSQL, SQLite, Pandas, NumPy, SciPy, scikit-learn, XGBoost, SHAP, Power BI (DAX, Power Query), procesos ETL
+- **Cloud, DevOps y Pruebas:** Docker, Docker Compose, Git, GitHub Actions (CI/CD), Render, Flyway, Supabase, Cloudflare D1, JUnit 5, Testcontainers, Pytest, Playwright
 
 ---
 
